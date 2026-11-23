@@ -1,5 +1,3 @@
-# C++
-
 ## Начало
 - [Начало](https://github.com/natimys/cpp-course/wiki)
 - [Установка](https://github.com/natimys/cpp-course/wiki/Установка)
